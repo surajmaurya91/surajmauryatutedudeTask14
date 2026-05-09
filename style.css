@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 20px;
+     background-color: bisque;
+}
+.box{
+    background-color: rgb(228, 164, 67);
+}
+.box p{
+    color: red;
+}
